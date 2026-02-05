@@ -1,9 +1,136 @@
-<header style="background:#ff6b00;color:#fff;padding:1rem 2rem;">
-  <h1 style="margin:0">Komotini Culture Hub</h1>
+<header class="site-header">
+  <div class="container top-bar">
+    <p class="logo">Komotini Culture Hub</p>
+    <nav class="nav-links">
+      <a href="#news">Νέα</a>
+      <a href="#events-section">Εκδηλώσεις</a>
+      <a href="#themes">Θεματικές</a>
+      <a href="#community">Κοινότητα</a>
+      <button class="ghost-btn">Εγγραφή newsletter</button>
+    </nav>
+  </div>
+  <div class="container header-content">
+    <div>
+      <p class="eyebrow">Νέα & πολιτισμός</p>
+      <h1>Το σημείο αναφοράς για την Κομοτηνή, κάθε μέρα.</h1>
+      <p class="lead">
+        Ενημερώσου για νέα της πόλης, δράσεις, φεστιβάλ και πρωτοβουλίες που
+        φέρνουν κοντά την κοινότητα.
+      </p>
+      <div class="header-actions">
+        <button class="primary-btn">Δες τα τελευταία νέα</button>
+        <button class="ghost-btn">Πρότεινε είδηση</button>
+      </div>
+      <div class="metrics">
+        <div>
+          <p class="metric-value">42</p>
+          <p class="metric-label">Νέα την εβδομάδα</p>
+        </div>
+        <div>
+          <p class="metric-value">18</p>
+          <p class="metric-label">Εκδηλώσεις</p>
+        </div>
+        <div>
+          <p class="metric-value">12k</p>
+          <p class="metric-label">Αναγνώστες</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <p class="hero-title">Κύριο θέμα</p>
+      <h2>Νέο Πολιτιστικό Κέντρο ανοίγει στο κέντρο</h2>
+      <p class="hero-meta">Ρεπορτάζ</p>
+      <p class="hero-desc">
+        Αναλυτικό αφιέρωμα στις νέες δράσεις, τους χώρους και τα προγράμματα για
+        παιδιά και νέους δημιουργούς.
+      </p>
+      <button class="link-btn">Διάβασε το άρθρο</button>
+    </div>
+  </div>
 </header>
-<main id="events"></main>
+<main class="page">
+  <section id="news" class="container section-intro">
+    <div>
+      <h2>Τα νέα της Κομοτηνής</h2>
+      <p>
+        Ρεπορτάζ, ανακοινώσεις και ιστορίες που δίνουν τον παλμό της πόλης.
+      </p>
+    </div>
+    <div class="filters">
+      <span class="chip">Πολιτισμός</span>
+      <span class="chip">Κοινωνία</span>
+      <span class="chip">Εκπαίδευση</span>
+      <span class="chip">Αθλητισμός</span>
+    </div>
+  </section>
+  <section class="container">
+    <div id="news-grid" class="grid"></div>
+  </section>
+  <section id="events-section" class="container section-intro">
+    <div>
+      <h2>Προσεχείς εκδηλώσεις</h2>
+      <p>
+        Οργάνωσε το πρόγραμμά σου με επιλεγμένες προτάσεις για όλους.
+      </p>
+    </div>
+    <div class="filters">
+      <span class="chip">Μουσική</span>
+      <span class="chip">Γαστρονομία</span>
+      <span class="chip">Τεχνολογία</span>
+      <span class="chip">Οικογένεια</span>
+    </div>
+  </section>
+  <section class="container">
+    <div id="events" class="grid"></div>
+  </section>
+  <section id="themes" class="container section-intro">
+    <div>
+      <h2>Θεματικές ιστορίες</h2>
+      <p>
+        Διάλεξε κατηγορία και διάβασε αναλυτικό περιεχόμενο για την πόλη.
+      </p>
+    </div>
+  </section>
+  <section class="container theme-grid">
+    <a class="card theme-card" href="food.html">
+      <h3>Γεύσεις & Φαγητό</h3>
+      <p class="card-desc">Αφιερώματα σε τοπικούς δημιουργούς και γαστρονομικά νέα.</p>
+      <span class="link-btn">Άνοιγμα σελίδας</span>
+    </a>
+    <a class="card theme-card" href="tech.html">
+      <h3>Τεχνολογία</h3>
+      <p class="card-desc">Ιδέες, workshops και νέα για την ψηφιακή κοινότητα.</p>
+      <span class="link-btn">Άνοιγμα σελίδας</span>
+    </a>
+    <a class="card theme-card" href="dance.html">
+      <h3>Χορός & Παράδοση</h3>
+      <p class="card-desc">Χορευτικά σχήματα, πρόβες και πολιτιστικές δράσεις.</p>
+      <span class="link-btn">Άνοιγμα σελίδας</span>
+    </a>
+  </section>
+  <section id="community" class="container cta">
+    <div>
+      <h2>Γίνε μέρος της κοινότητας</h2>
+      <p>
+        Στείλε νέα, ανέβασε δράσεις ή δήλωσε συμμετοχή ως συνεργάτης.
+      </p>
+    </div>
+    <button class="primary-btn">Ξεκίνα τώρα</button>
+  </section>
+</main>
 <link rel="stylesheet" href="main.css" />
 <script type="module" src="app.js"></script>
-<footer style="background:#222;color:#fff;padding:1rem;text-align:center;">
-  &copy; 2024 KCH
+<footer class="site-footer">
+  <div class="container footer-content">
+    <div>
+      <h3>Komotini Culture Hub</h3>
+      <p>Η πλατφόρμα για νέα, δράσεις και σύγχρονο πολιτισμό στην Κομοτηνή.</p>
+    </div>
+    <div>
+      <p class="footer-label">Επικοινωνία</p>
+      <p>hello@kch.gr · +30 25310 00000</p>
+      <p>Μητροπολίτου 15, Κομοτηνή</p>
+    </div>
+  </div>
+  <p class="footer-note">&copy; 2026 KCH · Όλα τα δικαιώματα διατηρούνται.</p>
 </footer>

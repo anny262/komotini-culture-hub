@@ -1,13 +1,179 @@
 $primary:#ff6b00;
+$dark:#222;
+$muted:#5f6368;
 
-*{box-sizing:border-box}  
-body{margin:0;font-family:system-ui,sans-serif;line-height:1.6;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:"Inter",system-ui,sans-serif;
+  line-height:1.6;
+  background:#f4f5f7;
+  color:#1c1c1c
+}
 
-header{background:$primary;color:#fff;padding:1rem 2rem}
+.container{width:min(1100px,90%);margin:0 auto}
 
-.grid{display:grid;gap:1rem;
-  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-  padding:2rem;}
-.card{border:1px solid rgba(0,0,0,.1);border-radius:.75rem;padding:1rem;
-  h3{margin:.3rem 0}}
-footer{padding:1rem;text-align:center;background:#222;color:#fff}
+.site-header{
+  background:linear-gradient(120deg,$primary,#ff914d);
+  color:#fff;
+  padding:3rem 0 2.5rem
+}
+.top-bar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:1rem;
+  margin-bottom:2rem;
+  flex-wrap:wrap
+}
+.logo{font-weight:700;letter-spacing:.05rem}
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:.75rem;
+  flex-wrap:wrap
+}
+.nav-links a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:500
+}
+.nav-links a:hover{text-decoration:underline}
+.header-content{
+  display:grid;
+  gap:2rem;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  align-items:center
+}
+.eyebrow{text-transform:uppercase;font-size:.8rem;letter-spacing:.2rem}
+.lead{margin-top:1rem;font-size:1.05rem;color:#ffe7d1}
+.header-actions{margin-top:1.5rem;display:flex;gap:.75rem;flex-wrap:wrap}
+.metrics{
+  margin-top:2rem;
+  display:flex;
+  gap:2rem;
+  flex-wrap:wrap
+}
+.metric-value{font-size:1.6rem;font-weight:700}
+.metric-label{color:#ffe7d1;font-size:.9rem}
+.primary-btn,.ghost-btn,.link-btn{
+  border:none;
+  padding:.65rem 1.2rem;
+  border-radius:999px;
+  font-weight:600;
+  cursor:pointer
+}
+.primary-btn{background:#fff;color:$primary}
+.ghost-btn{background:rgba(255,255,255,.2);color:#fff}
+.hero-card{
+  background:#fff;
+  color:#1c1c1c;
+  border-radius:1rem;
+  padding:1.5rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.15)
+}
+.hero-title{font-size:.85rem;color:$muted;text-transform:uppercase}
+.hero-meta{margin:.5rem 0;color:$primary;font-weight:600}
+.hero-desc{color:$muted}
+
+.page{padding:2rem 0 3rem}
+.section-intro{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:2rem;
+  margin-bottom:1.5rem;
+  flex-wrap:wrap
+}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  background:#fff;
+  border:1px solid rgba(0,0,0,.08);
+  padding:.35rem .9rem;
+  border-radius:999px;
+  font-size:.85rem;
+  color:$muted
+}
+
+.grid{
+  display:grid;
+  gap:1.25rem;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr))
+}
+.theme-grid{
+  display:grid;
+  gap:1.25rem;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr))
+}
+.card{
+  background:#fff;
+  border-radius:1rem;
+  padding:1.4rem;
+  box-shadow:0 8px 20px rgba(0,0,0,.07);
+  display:flex;
+  flex-direction:column;
+  gap:.75rem
+}
+.card-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:$muted;
+  font-size:.9rem
+}
+.badge{
+  background:rgba(255,107,0,.12);
+  color:$primary;
+  padding:.2rem .6rem;
+  border-radius:999px;
+  font-size:.75rem;
+  font-weight:600
+}
+.card-desc{color:$muted}
+.card-meta{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:.9rem;
+  color:$muted
+}
+.news-card{border:1px solid rgba(0,0,0,.04)}
+.event-card{border-left:4px solid rgba(255,107,0,.5)}
+.theme-card{
+  text-decoration:none;
+  color:inherit;
+  border:1px solid rgba(0,0,0,.05)
+}
+.theme-card .link-btn{margin-top:auto}
+.link-btn{
+  background:transparent;
+  color:$primary;
+  padding:0;
+}
+.link-btn:hover{text-decoration:underline}
+
+.cta{
+  margin-top:2.5rem;
+  padding:2rem;
+  background:#fff;
+  border-radius:1.2rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:1.5rem;
+  flex-wrap:wrap
+}
+
+.site-footer{
+  background:$dark;
+  color:#fff;
+  padding:2rem 0 1rem;
+  margin-top:2rem
+}
+.footer-content{
+  display:flex;
+  gap:2rem;
+  justify-content:space-between;
+  flex-wrap:wrap
+}
+.footer-label{text-transform:uppercase;font-size:.8rem;color:#ffb37a}
+.footer-note{text-align:center;margin-top:1.5rem;color:#c7c7c7}

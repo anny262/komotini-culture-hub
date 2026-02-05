@@ -1,5 +1,74 @@
 {% include "templates/header.twig" %}
-<main id="events"></main>
+<main class="page">
+  <section id="news" class="container section-intro">
+    <div>
+      <h2>Τα νέα της Κομοτηνής</h2>
+      <p>
+        Ρεπορτάζ, ανακοινώσεις και ιστορίες που δίνουν τον παλμό της πόλης.
+      </p>
+    </div>
+    <div class="filters">
+      <span class="chip">Πολιτισμός</span>
+      <span class="chip">Κοινωνία</span>
+      <span class="chip">Εκπαίδευση</span>
+      <span class="chip">Αθλητισμός</span>
+    </div>
+  </section>
+  <section class="container">
+    <div id="news-grid" class="grid"></div>
+  </section>
+  <section id="events-section" class="container section-intro">
+    <div>
+      <h2>Προσεχείς εκδηλώσεις</h2>
+      <p>
+        Οργάνωσε το πρόγραμμά σου με επιλεγμένες προτάσεις για όλους.
+      </p>
+    </div>
+    <div class="filters">
+      <span class="chip">Μουσική</span>
+      <span class="chip">Γαστρονομία</span>
+      <span class="chip">Τεχνολογία</span>
+      <span class="chip">Οικογένεια</span>
+    </div>
+  </section>
+  <section class="container">
+    <div id="events" class="grid"></div>
+  </section>
+  <section id="themes" class="container section-intro">
+    <div>
+      <h2>Θεματικές ιστορίες</h2>
+      <p>
+        Διάλεξε κατηγορία και διάβασε αναλυτικό περιεχόμενο για την πόλη.
+      </p>
+    </div>
+  </section>
+  <section class="container theme-grid">
+    <a class="card theme-card" href="food.html">
+      <h3>Γεύσεις & Φαγητό</h3>
+      <p class="card-desc">Αφιερώματα σε τοπικούς δημιουργούς και γαστρονομικά νέα.</p>
+      <span class="link-btn">Άνοιγμα σελίδας</span>
+    </a>
+    <a class="card theme-card" href="tech.html">
+      <h3>Τεχνολογία</h3>
+      <p class="card-desc">Ιδέες, workshops και νέα για την ψηφιακή κοινότητα.</p>
+      <span class="link-btn">Άνοιγμα σελίδας</span>
+    </a>
+    <a class="card theme-card" href="dance.html">
+      <h3>Χορός & Παράδοση</h3>
+      <p class="card-desc">Χορευτικά σχήματα, πρόβες και πολιτιστικές δράσεις.</p>
+      <span class="link-btn">Άνοιγμα σελίδας</span>
+    </a>
+  </section>
+  <section id="community" class="container cta">
+    <div>
+      <h2>Γίνε μέρος της κοινότητας</h2>
+      <p>
+        Στείλε νέα, ανέβασε δράσεις ή δήλωσε συμμετοχή ως συνεργάτης.
+      </p>
+    </div>
+    <button class="primary-btn">Ξεκίνα τώρα</button>
+  </section>
+</main>
 {% include "templates/footer.twig" %}
 <link rel="stylesheet" href="../dist/main.css" />
 <script type="module" src="js/app.js"></script>
