@@ -1,0 +1,32 @@
+<header class="site-header">
+  <div class="container top-bar">
+    <p class="logo">Komotini Culture Hub</p>
+    <nav class="nav-links">
+      <a href="index.html#news">Νέα</a>
+      <a href="index.html#events-section">Εκδηλώσεις</a>
+      <a href="index.html#themes">Θεματικές</a>
+      <a href="index.html#community">Κοινότητα</a>
+      <button class="ghost-btn">Εγγραφή newsletter</button>
+    </nav>
+  </div>
+  <div class="container header-content">
+    <div>
+      <p class="eyebrow">{{ eyebrow }}</p>
+      <h1>{{ title }}</h1>
+      <p class="lead">{{ lead }}</p>
+    </div>
+  </div>
+</header>
+<main class="page">
+  <section class="container section-intro">
+    <div>
+      <h2>{{ section_title }}</h2>
+      <p>{{ section_lead }}</p>
+    </div>
+  </section>
+  <section class="container grid">
+    {{ content }}
+  </section>
+</main>
+<link rel="stylesheet" href="../dist/main.css" />
+{% include "templates/footer.twig" %}

@@ -59,19 +59,12 @@ const events = [
 const eventsGrid = document.getElementById('events');
 const newsGrid = document.getElementById('news-grid');
 
-const formatDate = (dateString) =>
-  new Intl.DateTimeFormat('el-GR', {
-    day: 'numeric',
-    month: 'long',
-  }).format(new Date(dateString));
-
 news.forEach((item) => {
   const card = document.createElement('article');
   card.className = 'card news-card';
   card.innerHTML = `
     <div class="card-header">
       <span class="badge">${item.tag}</span>
-      <time datetime="${item.date}">${formatDate(item.date)}</time>
     </div>
     <h3>${item.title}</h3>
     <p class="card-desc">${item.desc}</p>
@@ -89,7 +82,6 @@ events.forEach((event) => {
   card.innerHTML = `
     <div class="card-header">
       <span class="badge">${event.category}</span>
-      <time datetime="${event.date}">${formatDate(event.date)}</time>
     </div>
     <h3>${event.title}</h3>
     <p class="card-desc">${event.desc}</p>

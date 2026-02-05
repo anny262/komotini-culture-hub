@@ -101,6 +101,11 @@ body{
   gap:1.25rem;
   grid-template-columns:repeat(auto-fit,minmax(260px,1fr))
 }
+.theme-grid{
+  display:grid;
+  gap:1.25rem;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr))
+}
 .card{
   background:#fff;
   border-radius:1rem;
@@ -135,6 +140,12 @@ body{
 }
 .news-card{border:1px solid rgba(0,0,0,.04)}
 .event-card{border-left:4px solid rgba(255,107,0,.5)}
+.theme-card{
+  text-decoration:none;
+  color:inherit;
+  border:1px solid rgba(0,0,0,.05)
+}
+.theme-card .link-btn{margin-top:auto}
 .link-btn{
   background:transparent;
   color:var(--primary);
