@@ -1,9 +1,57 @@
-<header style="background:#ff6b00;color:#fff;padding:1rem 2rem;">
-  <h1 style="margin:0">Komotini Culture Hub</h1>
+<header class="site-header">
+  <div class="container header-content">
+    <div>
+      <p class="eyebrow">Komotini Culture Hub</p>
+      <h1>Ζωντανές εμπειρίες στην καρδιά της Κομοτηνής</h1>
+      <p class="lead">
+        Ανακάλυψε πολιτιστικές δράσεις, τοπικές γεύσεις και τεχνολογικές συναντήσεις
+        που φέρνουν κοντά την κοινότητα.
+      </p>
+      <div class="header-actions">
+        <button class="primary-btn">Δες όλα τα events</button>
+        <button class="ghost-btn">Πρότεινε δράση</button>
+      </div>
+    </div>
+    <div class="hero-card">
+      <p class="hero-title">Επόμενη μεγάλη στιγμή</p>
+      <h2>Θρακικό Φεστιβάλ 2024</h2>
+      <p class="hero-meta">20 Μαΐου · Κεντρική Πλατεία</p>
+      <p class="hero-desc">Μουσική, χοροί και εργαστήρια για όλες τις ηλικίες.</p>
+    </div>
+  </div>
 </header>
-<main id="events"></main>
+<main class="page">
+  <section class="container section-intro">
+    <div>
+      <h2>Προσεχείς εκδηλώσεις</h2>
+      <p>
+        Ενημερώσου για τα events της εβδομάδας, δημιούργησε το πρόγραμμα σου και
+        μοιράσου το με φίλους.
+      </p>
+    </div>
+    <div class="filters">
+      <span class="chip">Μουσική</span>
+      <span class="chip">Γαστρονομία</span>
+      <span class="chip">Τεχνολογία</span>
+      <span class="chip">Οικογένεια</span>
+    </div>
+  </section>
+  <section class="container">
+    <div id="events" class="grid"></div>
+  </section>
+</main>
 <link rel="stylesheet" href="main.css" />
 <script type="module" src="app.js"></script>
-<footer style="background:#222;color:#fff;padding:1rem;text-align:center;">
-  &copy; 2024 KCH
+<footer class="site-footer">
+  <div class="container footer-content">
+    <div>
+      <h3>Komotini Culture Hub</h3>
+      <p>Η ψηφιακή σκηνή που ενώνει δημιουργούς, συλλόγους και επισκέπτες.</p>
+    </div>
+    <div>
+      <p class="footer-label">Επικοινωνία</p>
+      <p>hello@kch.gr · +30 25310 00000</p>
+    </div>
+  </div>
+  <p class="footer-note">&copy; 2024 KCH</p>
 </footer>
