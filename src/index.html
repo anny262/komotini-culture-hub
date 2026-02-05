@@ -1,5 +1,24 @@
 {% include "templates/header.twig" %}
-<main id="events"></main>
+<main class="page">
+  <section class="container section-intro">
+    <div>
+      <h2>Προσεχείς εκδηλώσεις</h2>
+      <p>
+        Ενημερώσου για τα events της εβδομάδας, δημιούργησε το πρόγραμμα σου και
+        μοιράσου το με φίλους.
+      </p>
+    </div>
+    <div class="filters">
+      <span class="chip">Μουσική</span>
+      <span class="chip">Γαστρονομία</span>
+      <span class="chip">Τεχνολογία</span>
+      <span class="chip">Οικογένεια</span>
+    </div>
+  </section>
+  <section class="container">
+    <div id="events" class="grid"></div>
+  </section>
+</main>
 {% include "templates/footer.twig" %}
 <link rel="stylesheet" href="../dist/main.css" />
 <script type="module" src="js/app.js"></script>
